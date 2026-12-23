@@ -1,0 +1,12 @@
+data/
+logs/
+weights/
+*.zip
+!training/best_checkpoints.zip
+__pycache__/
+*.pyc
+*.so
+*.egg-info/
+outputs/
+slurm-*.out
+MPI-Sintel-*.zip

@@ -1,0 +1,34 @@
+Seq: leapvo_shibuya 
+
+APE w.r.t. translation part (m)
+(with Sim(3) Umeyama alignment)
+
+       max	0.101299
+      mean	0.015266
+    median	0.014158
+       min	0.001773
+      rmse	0.018642
+       sse	0.034752
+       std	0.010699
+RPE w.r.t. rotation angle in degrees (deg)
+for delta = 1 (frames) using all pairs
+(with Sim(3) Umeyama alignment)
+
+       max	1.871087
+      mean	0.030976
+    median	0.011081
+       min	0.002131
+      rmse	0.188561
+       sse	3.519972
+       std	0.185999
+RPE w.r.t. translation part (m)
+for delta = 1 (frames) using all pairs
+(with Sim(3) Umeyama alignment)
+
+       max	0.098008
+      mean	0.003390
+    median	0.001936
+       min	0.000141
+      rmse	0.010265
+       sse	0.010432
+       std	0.009690

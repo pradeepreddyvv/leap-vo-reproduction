@@ -1,0 +1,58 @@
+2026-03-24 01:53:47
+2026-03-31 23:28:48 | Job 49665430
+sintel-alley_2       | ATE: 0.00181, RPE trans: 0.00110, RPE rot: 0.04199
+0.00181
+0.00110
+0.04199
+sintel-ambush_4      | ATE: 0.01551, RPE trans: 0.00762, RPE rot: 0.09236
+0.01551
+0.00762
+0.09236
+sintel-ambush_5      | ATE: 0.00431, RPE trans: 0.00290, RPE rot: 0.23029
+0.00431
+0.00290
+0.23029
+sintel-ambush_6      | ATE: 0.05364, RPE trans: 0.04317, RPE rot: 1.01896
+0.05364
+0.04317
+1.01896
+sintel-cave_2        | ATE: 0.02344, RPE trans: 0.01376, RPE rot: 0.03411
+0.02344
+0.01376
+0.03411
+sintel-cave_4        | ATE: 0.05305, RPE trans: 0.01758, RPE rot: 0.12192
+0.05305
+0.01758
+0.12192
+sintel-market_2      | ATE: 0.00600, RPE trans: 0.01197, RPE rot: 0.01924
+0.00600
+0.01197
+0.01924
+sintel-market_5      | ATE: 0.01060, RPE trans: 0.00713, RPE rot: 0.02091
+0.01060
+0.00713
+0.02091
+sintel-market_6      | ATE: 0.01992, RPE trans: 0.00801, RPE rot: 0.04377
+0.01992
+0.00801
+0.04377
+sintel-shaman_3      | ATE: 0.00170, RPE trans: 0.00047, RPE rot: 0.03681
+0.00170
+0.00047
+0.03681
+sintel-sleeping_1    | ATE: 0.00097, RPE trans: 0.00048, RPE rot: 0.03482
+0.00097
+0.00048
+0.03482
+sintel-sleeping_2    | ATE: 0.00115, RPE trans: 0.00115, RPE rot: 0.02493
+0.00115
+0.00115
+0.02493
+sintel-temple_2      | ATE: 0.01017, RPE trans: 0.00941, RPE rot: 0.04234
+0.01017
+0.00941
+0.04234
+sintel-temple_3      | ATE: 0.29293, RPE trans: 0.10354, RPE rot: 0.09700
+0.29293
+0.10354
+0.09700

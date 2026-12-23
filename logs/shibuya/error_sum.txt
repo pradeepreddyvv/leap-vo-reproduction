@@ -1,0 +1,32 @@
+2026-03-24 06:53:44
+2026-03-31 23:39:38 | Job 49665430
+2026-04-01 03:48:12 | Job 49671901
+2026-04-01 14:35:58 | Job 49701234
+shibuya-Standing01   | ATE: 0.00787, RPE trans: 0.00576, RPE rot: 0.02850
+0.00787
+0.00576
+0.02850
+shibuya-Standing02   | ATE: 0.01864, RPE trans: 0.01027, RPE rot: 0.18856
+0.01864
+0.01027
+0.18856
+shibuya-RoadCrossing03 | ATE: 0.03998, RPE trans: 0.01048, RPE rot: 0.01675
+0.03998
+0.01048
+0.01675
+shibuya-RoadCrossing04 | ATE: 0.03163, RPE trans: 0.00683, RPE rot: 0.01780
+0.03163
+0.00683
+0.01780
+shibuya-RoadCrossing05 | ATE: 0.01123, RPE trans: 0.00853, RPE rot: 0.46260
+0.01123
+0.00853
+0.46260
+shibuya-RoadCrossing06 | ATE: 0.06951, RPE trans: 0.01205, RPE rot: 0.01965
+0.06951
+0.01205
+0.01965
+shibuya-RoadCrossing07 | ATE: 0.02482, RPE trans: 0.00874, RPE rot: 0.02202
+0.02482
+0.00874
+0.02202

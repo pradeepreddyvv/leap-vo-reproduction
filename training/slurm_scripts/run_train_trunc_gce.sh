@@ -1,0 +1,42 @@
+#!/bin/bash
+#SBATCH -p public
+#SBATCH -G 2g.20gb:1
+#SBATCH --mem=32G
+#SBATCH -c 8
+#SBATCH -t 12:00:00
+#SBATCH -o /scratch/%u/leapvo_training_fresh/logs/train_trunc_%j.out
+#SBATCH -e /scratch/%u/leapvo_training_fresh/logs/train_trunc_%j.err
+#SBATCH --job-name=leapvo_trunc
+#SBATCH --account=class_cse59818158spring2026
+
+set -e
+module load mamba/latest
+module load cuda-11.8.0-gcc-12.1.0
+source activate /scratch/$USER/conda_envs/leapvo_pt201
+
+WORKDIR=/scratch/$USER/leapvo_training_fresh/repo
+cd $WORKDIR
+export PYTHONPATH=$WORKDIR/main
+export LD_LIBRARY_PATH=/scratch/$USER/conda_envs/leapvo_pt201/lib/python3.10/site-packages/torch/lib:$LD_LIBRARY_PATH
+
+echo "LEAP-VO Training — Truncated GCE (RESUME) | Job: $SLURM_JOB_ID | $(date)"
+python -c "import torch; print(f'PyTorch: {torch.__version__}, CUDA: {torch.cuda.is_available()}')"
+python -c "import cuda_corr; import lietorch_backends; print('Extensions OK')"
+
+echo "Starting training (resuming from checkpoint)..."
+python train.py \
+    --dataset_root /scratch/$USER/leapvo_training_fresh/repo/training_dataset \
+    --ckpt_path /scratch/$USER/leapvo_training_fresh/checkpoints \
+    --run_name trunc_both \
+    --loss_vis trunc_gce --loss_dyn trunc_gce \
+    --gce_q 0.7 --trunc_frac 0.7 \
+    --num_steps 33000 \
+    --num_workers 4 \
+    --num_anchors 64 --num_tracks 128 \
+    --grad_accum_steps 1 \
+    --log_every 50 \
+    --save_every 200 \
+    --resume \
+    --pretrained_fnet weights/cotracker_stride_4_wind_8.pth
+
+echo "Done: $(date)"
